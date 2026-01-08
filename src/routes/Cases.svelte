@@ -29,10 +29,10 @@
           href="/cases/cleaning-equipment-industry"
         />
 
-        <!-- 案例 2: GLP 采购分析系统 -->
+        <!-- 案例 2: 采购分析系统 -->
         <CaseCard
           industry="企业采购"
-          title="企业采购｜GLP 采购决策支持系统"
+          title="企业采购｜采购决策支持系统"
           problem="大型企业采购部门。痛点：采购判断高度依赖个人经验、风险在合同执行或审计阶段才被发现、经验难以继承新人重复踩坑、管理层频繁介入事务。系统让风险前移至合同进入阶段、采购人员从判断对错转为执行规则、管理层从频繁介入转为关注异常。"
           href="/cases/procurement-analysis"
         />

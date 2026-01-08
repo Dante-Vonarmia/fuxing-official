@@ -4,7 +4,7 @@
 
   const caseData = {
     industry: '企业采购',
-    title: '企业采购｜GLP 采购决策支持系统',
+    title: '企业采购｜采购决策支持系统',
     subtitle: '让风险在采购判断阶段就被看见',
 
     problemTitle: '客户面临的核心问题',
