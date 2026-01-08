@@ -45,6 +45,71 @@
         <p class="context-outro">一样不缺。</p>
         <p class="highlight-issue">但成交始终不稳定，销售精力被大量低价值线索消耗。</p>
       </div>
+
+      <!-- Before/After Data Visualization -->
+      <div class="data-comparison animate-on-scroll">
+        <h3>引入 Agent 前后的对比</h3>
+        <div class="comparison-grid">
+          <div class="comparison-card before">
+            <div class="card-header">
+              <span class="label">引入前</span>
+            </div>
+            <div class="metric-item">
+              <div class="metric-visual">
+                <svg width="120" height="120" viewBox="0 0 120 120">
+                  <circle cx="60" cy="60" r="50" fill="none" stroke="#ecf0f1" stroke-width="10"/>
+                  <circle cx="60" cy="60" r="50" fill="none" stroke="#e74c3c" stroke-width="10"
+                          stroke-dasharray="94 314" stroke-dashoffset="0"
+                          transform="rotate(-90 60 60)" class="progress-circle"/>
+                  <text x="60" y="70" text-anchor="middle" font-size="28" font-weight="bold" fill="#e74c3c">30%</text>
+                </svg>
+              </div>
+              <p class="metric-label">线索有效转化率</p>
+            </div>
+            <div class="issues-list">
+              <div class="issue-item">❌ 销售精力分散</div>
+              <div class="issue-item">❌ 判断标准不一致</div>
+              <div class="issue-item">❌ 新人培训周期长</div>
+            </div>
+          </div>
+
+          <div class="comparison-arrow">
+            <svg width="60" height="60" viewBox="0 0 60 60">
+              <defs>
+                <linearGradient id="arrowGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" style="stop-color:#3498db;stop-opacity:1" />
+                  <stop offset="100%" style="stop-color:#2ecc71;stop-opacity:1" />
+                </linearGradient>
+              </defs>
+              <path d="M 10 30 L 40 30 L 40 20 L 55 30 L 40 40 L 40 30"
+                    fill="url(#arrowGradient)" class="arrow-animate"/>
+            </svg>
+          </div>
+
+          <div class="comparison-card after">
+            <div class="card-header">
+              <span class="label">引入后</span>
+            </div>
+            <div class="metric-item">
+              <div class="metric-visual">
+                <svg width="120" height="120" viewBox="0 0 120 120">
+                  <circle cx="60" cy="60" r="50" fill="none" stroke="#ecf0f1" stroke-width="10"/>
+                  <circle cx="60" cy="60" r="50" fill="none" stroke="#2ecc71" stroke-width="10"
+                          stroke-dasharray="226 314" stroke-dashoffset="0"
+                          transform="rotate(-90 60 60)" class="progress-circle-after"/>
+                  <text x="60" y="70" text-anchor="middle" font-size="28" font-weight="bold" fill="#2ecc71">72%</text>
+                </svg>
+              </div>
+              <p class="metric-label">线索有效转化率</p>
+            </div>
+            <div class="improvements-list">
+              <div class="improvement-item">✅ 优先级明确</div>
+              <div class="improvement-item">✅ 判断可量化</div>
+              <div class="improvement-item">✅ 经验可沉淀</div>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -108,6 +173,103 @@
             </div>
           </div>
         </div>
+      </div>
+
+      <!-- Agent Processing Flow Visualization -->
+      <div class="process-flow animate-on-scroll">
+        <h3>Agent 判断过程可视化</h3>
+        <div class="flow-diagram">
+          <svg viewBox="0 0 800 400" class="flow-svg">
+            <defs>
+              <linearGradient id="flowGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+                <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+              </linearGradient>
+              <marker id="arrowhead" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+                <polygon points="0 0, 10 3, 0 6" fill="#764ba2" />
+              </marker>
+            </defs>
+
+            <!-- Input Box -->
+            <g class="flow-box" data-step="1">
+              <rect x="50" y="150" width="120" height="80" rx="10" fill="#e8f4fd" stroke="#3498db" stroke-width="2"/>
+              <text x="110" y="180" text-anchor="middle" font-size="14" font-weight="bold" fill="#2c3e50">原始线索</text>
+              <text x="110" y="200" text-anchor="middle" font-size="11" fill="#7f8c8d">姓名/电话</text>
+              <text x="110" y="216" text-anchor="middle" font-size="11" fill="#7f8c8d">咨询内容</text>
+            </g>
+
+            <!-- Arrow 1 -->
+            <line x1="170" y1="190" x2="230" y2="190" stroke="#764ba2" stroke-width="2" marker-end="url(#arrowhead)" class="flow-line" data-delay="0.5"/>
+
+            <!-- Process Box 1: 结构化 -->
+            <g class="flow-box" data-step="2">
+              <rect x="230" y="30" width="140" height="100" rx="10" fill="url(#flowGradient)" opacity="0.9"/>
+              <text x="300" y="55" text-anchor="middle" font-size="14" font-weight="bold" fill="white">① 结构化</text>
+              <text x="300" y="75" text-anchor="middle" font-size="10" fill="white">• 提取行业</text>
+              <text x="300" y="90" text-anchor="middle" font-size="10" fill="white">• 识别场景</text>
+              <text x="300" y="105" text-anchor="middle" font-size="10" fill="white">• 判断阶段</text>
+              <text x="300" y="120" text-anchor="middle" font-size="10" fill="white">• 评估规模</text>
+            </g>
+
+            <!-- Arrow 2 -->
+            <line x1="300" y1="130" x2="300" y2="150" stroke="#764ba2" stroke-width="2" marker-end="url(#arrowhead)" class="flow-line" data-delay="1"/>
+
+            <!-- Process Box 2: 对照 -->
+            <g class="flow-box" data-step="3">
+              <rect x="230" y="150" width="140" height="100" rx="10" fill="url(#flowGradient)" opacity="0.9"/>
+              <text x="300" y="175" text-anchor="middle" font-size="14" font-weight="bold" fill="white">② 历史对照</text>
+              <text x="300" y="195" text-anchor="middle" font-size="10" fill="white">• 匹配成交案例</text>
+              <text x="300" y="210" text-anchor="middle" font-size="10" fill="white">• 对比流失案例</text>
+              <text x="300" y="225" text-anchor="middle" font-size="10" fill="white">• 计算相似度</text>
+              <text x="300" y="240" text-anchor="middle" font-size="10" fill="white">• 分析差异</text>
+            </g>
+
+            <!-- Arrow 3 -->
+            <line x1="300" y1="250" x2="300" y2="270" stroke="#764ba2" stroke-width="2" marker-end="url(#arrowhead)" class="flow-line" data-delay="1.5"/>
+
+            <!-- Process Box 3: 建议 -->
+            <g class="flow-box" data-step="4">
+              <rect x="230" y="270" width="140" height="100" rx="10" fill="url(#flowGradient)" opacity="0.9"/>
+              <text x="300" y="295" text-anchor="middle" font-size="14" font-weight="bold" fill="white">③ 输出建议</text>
+              <text x="300" y="315" text-anchor="middle" font-size="10" fill="white">• 优先级判断</text>
+              <text x="300" y="330" text-anchor="middle" font-size="10" fill="white">• 跟进策略</text>
+              <text x="300" y="345" text-anchor="middle" font-size="10" fill="white">• 判断依据</text>
+              <text x="300" y="360" text-anchor="middle" font-size="10" fill="white">• 风险提示</text>
+            </g>
+
+            <!-- Arrow 4 -->
+            <line x1="370" y1="320" x2="430" y2="320" stroke="#764ba2" stroke-width="2" marker-end="url(#arrowhead)" class="flow-line" data-delay="2"/>
+
+            <!-- Output Boxes -->
+            <g class="flow-box" data-step="5">
+              <!-- 优先跟进 -->
+              <rect x="430" y="50" width="150" height="70" rx="8" fill="#d1f2eb" stroke="#2ecc71" stroke-width="2"/>
+              <text x="505" y="75" text-anchor="middle" font-size="13" font-weight="bold" fill="#27ae60">⭐ 优先跟进</text>
+              <text x="505" y="93" text-anchor="middle" font-size="10" fill="#27ae60">成交概率高</text>
+              <text x="505" y="108" text-anchor="middle" font-size="10" fill="#27ae60">建议立即联系</text>
+
+              <!-- 长期培育 -->
+              <rect x="430" y="140" width="150" height="70" rx="8" fill="#fef5e7" stroke="#f39c12" stroke-width="2"/>
+              <text x="505" y="165" text-anchor="middle" font-size="13" font-weight="bold" fill="#d68910">📅 长期培育</text>
+              <text x="505" y="183" text-anchor="middle" font-size="10" fill="#d68910">需求明确但时机未到</text>
+              <text x="505" y="198" text-anchor="middle" font-size="10" fill="#d68910">定期跟进</text>
+
+              <!-- 建议过滤 -->
+              <rect x="430" y="230" width="150" height="70" rx="8" fill="#fadbd8" stroke="#e74c3c" stroke-width="2"/>
+              <text x="505" y="255" text-anchor="middle" font-size="13" font-weight="bold" fill="#c0392b">🚫 建议过滤</text>
+              <text x="505" y="273" text-anchor="middle" font-size="10" fill="#c0392b">不匹配目标客户</text>
+              <text x="505" y="288" text-anchor="middle" font-size="10" fill="#c0392b">避免资源浪费</text>
+            </g>
+
+            <!-- Feedback Loop -->
+            <path d="M 580 160 Q 650 160, 650 80 Q 650 20, 300 20"
+                  stroke="#95a5a6" stroke-width="2" stroke-dasharray="5,5"
+                  fill="none" marker-end="url(#arrowhead)" class="feedback-loop"/>
+            <text x="650" y="100" font-size="11" fill="#7f8c8d">持续学习</text>
+            <text x="650" y="115" font-size="11" fill="#7f8c8d">动态优化</text>
+          </svg>
+        </div>
+        <p class="flow-note">💡 每个判断结果都会反馈到系统，持续优化判断准确度</p>
       </div>
 
       <!-- Decision Output -->
@@ -402,6 +564,283 @@
     background: rgba(231, 76, 60, 0.08);
     border-radius: 8px;
     line-height: 1.6;
+  }
+
+  /* Data Comparison */
+  .data-comparison {
+    margin-top: var(--space-xl);
+    padding: var(--space-xl);
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+  }
+
+  .data-comparison h3 {
+    text-align: center;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--color-text-dark);
+    margin-bottom: var(--space-xl);
+  }
+
+  .comparison-grid {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    gap: var(--space-lg);
+    align-items: center;
+  }
+
+  .comparison-card {
+    background: white;
+    padding: var(--space-lg);
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+    transition: transform 0.3s ease;
+  }
+
+  .comparison-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+  }
+
+  .comparison-card.before {
+    border: 2px solid #e74c3c;
+  }
+
+  .comparison-card.after {
+    border: 2px solid #2ecc71;
+  }
+
+  .card-header {
+    text-align: center;
+    margin-bottom: var(--space-md);
+  }
+
+  .card-header .label {
+    display: inline-block;
+    padding: 0.5rem 1.5rem;
+    border-radius: 20px;
+    font-weight: 700;
+    font-size: 0.95rem;
+  }
+
+  .comparison-card.before .label {
+    background: linear-gradient(135deg, #fadbd8 0%, #f5b7b1 100%);
+    color: #c0392b;
+  }
+
+  .comparison-card.after .label {
+    background: linear-gradient(135deg, #d1f2eb 0%, #a3e4d7 100%);
+    color: #27ae60;
+  }
+
+  .metric-item {
+    text-align: center;
+    margin-bottom: var(--space-md);
+  }
+
+  .metric-visual {
+    display: flex;
+    justify-content: center;
+    margin-bottom: var(--space-sm);
+  }
+
+  .metric-label {
+    font-size: 0.95rem;
+    color: var(--color-text);
+    font-weight: 600;
+  }
+
+  .issues-list,
+  .improvements-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xs);
+  }
+
+  .issue-item,
+  .improvement-item {
+    padding: 0.5rem;
+    border-radius: 6px;
+    font-size: 0.9rem;
+  }
+
+  .issue-item {
+    background: rgba(231, 76, 60, 0.05);
+    color: #c0392b;
+  }
+
+  .improvement-item {
+    background: rgba(46, 204, 113, 0.05);
+    color: #27ae60;
+  }
+
+  .comparison-arrow {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  /* SVG Animations */
+  @keyframes progressFill {
+    from {
+      stroke-dashoffset: 314;
+    }
+    to {
+      stroke-dashoffset: 0;
+    }
+  }
+
+  @keyframes arrowPulse {
+    0%, 100% {
+      opacity: 1;
+      transform: translateX(0);
+    }
+    50% {
+      opacity: 0.6;
+      transform: translateX(5px);
+    }
+  }
+
+  .animate-on-scroll {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+  }
+
+  .animate-on-scroll.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .visible .progress-circle,
+  .visible .progress-circle-after {
+    animation: progressFill 2s ease-out forwards;
+  }
+
+  .visible .arrow-animate {
+    animation: arrowPulse 2s ease-in-out infinite;
+  }
+
+  /* Process Flow */
+  .process-flow {
+    margin-top: var(--space-xl);
+    padding: var(--space-xl);
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+  }
+
+  .process-flow h3 {
+    text-align: center;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--color-text-dark);
+    margin-bottom: var(--space-lg);
+  }
+
+  .flow-diagram {
+    display: flex;
+    justify-content: center;
+    margin-bottom: var(--space-md);
+  }
+
+  .flow-svg {
+    width: 100%;
+    max-width: 800px;
+    height: auto;
+  }
+
+  .flow-note {
+    text-align: center;
+    font-size: 1rem;
+    color: var(--color-text);
+    margin: 0;
+    padding: var(--space-md);
+    background: linear-gradient(135deg, #fef5e7 0%, #fdebd0 100%);
+    border-radius: 8px;
+  }
+
+  /* SVG Flow Animations */
+  @keyframes fadeInBox {
+    from {
+      opacity: 0;
+      transform: scale(0.8);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+
+  @keyframes drawLine {
+    from {
+      stroke-dashoffset: 100;
+    }
+    to {
+      stroke-dashoffset: 0;
+    }
+  }
+
+  @keyframes dashMove {
+    to {
+      stroke-dashoffset: -20;
+    }
+  }
+
+  .visible .flow-box {
+    animation: fadeInBox 0.6s ease-out forwards;
+    opacity: 0;
+  }
+
+  .visible .flow-box[data-step="1"] {
+    animation-delay: 0s;
+  }
+
+  .visible .flow-box[data-step="2"] {
+    animation-delay: 0.5s;
+  }
+
+  .visible .flow-box[data-step="3"] {
+    animation-delay: 1s;
+  }
+
+  .visible .flow-box[data-step="4"] {
+    animation-delay: 1.5s;
+  }
+
+  .visible .flow-box[data-step="5"] {
+    animation-delay: 2s;
+  }
+
+  .flow-line {
+    stroke-dasharray: 100;
+    stroke-dashoffset: 100;
+  }
+
+  .visible .flow-line {
+    animation: drawLine 0.5s ease-out forwards;
+  }
+
+  .visible .flow-line[data-delay="0.5"] {
+    animation-delay: 0.5s;
+  }
+
+  .visible .flow-line[data-delay="1"] {
+    animation-delay: 1s;
+  }
+
+  .visible .flow-line[data-delay="1.5"] {
+    animation-delay: 1.5s;
+  }
+
+  .visible .flow-line[data-delay="2"] {
+    animation-delay: 2s;
+  }
+
+  .feedback-loop {
+    stroke-dasharray: 10 10;
+    animation: dashMove 20s linear infinite;
   }
 
   /* Agent Workflow */
@@ -814,6 +1253,15 @@
       padding: var(--space-lg) 0;
     }
 
+    .comparison-grid {
+      grid-template-columns: 1fr;
+      gap: var(--space-md);
+    }
+
+    .comparison-arrow {
+      transform: rotate(90deg);
+    }
+
     .agent-workflow {
       flex-direction: column;
     }
@@ -841,6 +1289,10 @@
 
     .summary-text {
       font-size: 1.15rem;
+    }
+
+    .data-comparison {
+      padding: var(--space-md);
     }
   }
 </style>
